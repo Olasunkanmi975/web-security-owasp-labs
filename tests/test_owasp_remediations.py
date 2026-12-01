@@ -70,6 +70,16 @@ class TestOwaspLabs(unittest.TestCase):
         self.assertEqual(strong["score"], 100)
         self.assertEqual(strong["grade"], "A")
 
+    def test_csrf_token_manager_rejects_forgery_and_expiry(self):
+        mod = _load_module("labs/04-csrf-protection/csrf_defense.py", "csrf_defense")
+        mgr = mod.CSRFTokenManager(b"k" * 32, ttl_seconds=600)
+        token = mgr.generate("session_abc", now=1000)
+
+        self.assertTrue(mgr.validate("session_abc", token, now=1200))
+        self.assertFalse(mgr.validate("other_session", token, now=1200))
+        self.assertFalse(mgr.validate("session_abc", token + "tamper", now=1200))
+        self.assertFalse(mgr.validate("session_abc", token, now=1700))
+
 
 if __name__ == "__main__":
     unittest.main()
