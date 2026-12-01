@@ -33,7 +33,7 @@ cd web-security-owasp-labs
 python -m unittest discover -s tests -v
 
 # Audit HTTP security headers on an authorized HTTPS endpoint
-python scripts/header_auditor.py https://cybersec-portfolio.vercel.app
+python scripts/header_auditor.py https://cybersec-portfolio-olive.vercel.app
 ```
 
 ---
@@ -47,4 +47,4 @@ All vulnerability exercises are documented strictly for defensive engineering, s
 ## Author
 
 **Abubakar Olasunkanmi Kamarudeen** — Final-Year B.Sc. Cybersecurity Student, AI Engineer & IT Support Specialist  
-[Portfolio](https://cybersec-portfolio.vercel.app) · [LinkedIn](https://www.linkedin.com/in/abubakar-kamarudeen-91b06038a/) · [TryHackMe](https://tryhackme.com/p/kamzentertainer)
+[Portfolio](https://cybersec-portfolio-olive.vercel.app) · [LinkedIn](https://www.linkedin.com/in/abubakar-kamarudeen-91b06038a/) · [TryHackMe](https://tryhackme.com/p/kamzentertainer)

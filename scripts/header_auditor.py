@@ -77,7 +77,7 @@ def fetch_headers(url: str, timeout: int = 8) -> Dict[str, str]:
 
 def main(argv: List[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description="Audit HTTP security response headers against OWASP guidelines.")
-    parser.add_argument("url", help="Target HTTPS URL to inspect (e.g. https://cybersec-portfolio.vercel.app)")
+    parser.add_argument("url", help="Target HTTPS URL to inspect (e.g. https://cybersec-portfolio-olive.vercel.app)")
     parser.add_argument("--json", action="store_true", help="Print structured JSON output")
     args = parser.parse_args(argv)
 

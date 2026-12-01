@@ -13,7 +13,7 @@
   <text x="22" y="121" fill="#34D399" font-family="JetBrains Mono, Consolas, Menlo, monospace" font-size="12.5" xml:space="preserve">test_idor_remediation_blocks_cross_user_access . ok</text>
   <text x="22" y="142" fill="#34D399" font-family="JetBrains Mono, Consolas, Menlo, monospace" font-size="12.5" xml:space="preserve">test_http_header_auditor_scoring ............... ok</text>
   <text x="22" y="163" fill="#E2E8F0" font-family="JetBrains Mono, Consolas, Menlo, monospace" font-size="12.5" xml:space="preserve">Ran 4 tests in 0.136s — OK</text>
-  <text x="22" y="184" fill="#38BDF8" font-family="JetBrains Mono, Consolas, Menlo, monospace" font-size="12.5" xml:space="preserve">$ python scripts/header_auditor.py https://cybersec-portfolio.vercel.app</text>
+  <text x="22" y="184" fill="#38BDF8" font-family="JetBrains Mono, Consolas, Menlo, monospace" font-size="12.5" xml:space="preserve">$ python scripts/header_auditor.py https://cybersec-portfolio-olive.vercel.app</text>
   <text x="22" y="205" fill="#34D399" font-family="JetBrains Mono, Consolas, Menlo, monospace" font-size="12.5" xml:space="preserve">[+] PRESENT : strict-transport-security | x-frame-options | x-content-type-options</text>
   <text x="22" y="226" fill="#94A3B8" font-family="JetBrains Mono, Consolas, Menlo, monospace" font-size="12.5" xml:space="preserve">[*] OWASP Secure Headers compliance check complete.</text>
 </svg>
